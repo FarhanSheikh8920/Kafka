@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+}
+body {
+  background-color:aliceblue;
+}
+ 
+
+
+.course-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40%;
+  margin-left: 20%;
+  height: 10vh;
+  width: 40%;
+  box-sizing: content-box;
+  
+}
+.course-container h1 {
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+.course-container p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+.course-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #4d78a7;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+.course-container button:hover {
+  background-color: #3b5a7f;
+}
+.landing-page {
+  box-shadow: #333 0px 0px 10px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  width: 50%;
+  border-radius: 10px;
+  border-top: #333 2px solid;
+  border-right: #333 2px solid;
+  border-bottom: #333 2px solid;
+  border-left: #333 2px solid;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 20px;
+  width: 80%;
+  max-width: 500px;
+
+  margin-left: 20%;
+  background-color: #f0f0f0;
+}
+.landing-page h2 {
+  font-size: 2.5rem;
+  color: #333;
+}
+.landing-page p {
+  font-size: 1.2rem;
+  color: #666;
+}
+.landing-page button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+.landing-page button:hover {
+  background-color: #0056b3;
+}
